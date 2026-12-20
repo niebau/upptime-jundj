@@ -4,15 +4,15 @@
     "url": "https://gartenallerlei.de",
     "icon": "https://icons.duckduckgo.com/ip3/gartenallerlei.de.ico",
     "slug": "gartenallerlei",
-    "status": "up",
+    "status": "down",
     "uptime": "99.79%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.64%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.79%",
     "time": 2162,
     "timeDay": 2271,
-    "timeWeek": 1874,
+    "timeWeek": 1823,
     "timeMonth": 2057,
     "timeYear": 2162,
     "dailyMinutesDown": {
@@ -26,7 +26,8 @@
       "2026-06-22": 59,
       "2026-06-27": 24,
       "2026-08-02": 20,
-      "2026-10-21": 213
+      "2026-10-21": 213,
+      "2026-12-20": 20
     }
   },
   {
@@ -34,15 +35,15 @@
     "url": "https://rollibeet.de",
     "icon": "https://icons.duckduckgo.com/ip3/rollibeet.de.ico",
     "slug": "rollibeet",
-    "status": "up",
+    "status": "down",
     "uptime": "99.82%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.98%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.82%",
     "time": 1645,
     "timeDay": 1909,
-    "timeWeek": 1827,
+    "timeWeek": 1716,
     "timeMonth": 1832,
     "timeYear": 1645,
     "dailyMinutesDown": {
@@ -55,7 +56,8 @@
       "2026-06-22": 54,
       "2026-06-27": 19,
       "2026-08-02": 15,
-      "2026-10-21": 212
+      "2026-10-21": 212,
+      "2026-12-20": 15
     }
   },
   {
@@ -63,15 +65,15 @@
     "url": "https://lumodomo.de",
     "icon": "https://icons.duckduckgo.com/ip3/lumodomo.de.ico",
     "slug": "lumodomo",
-    "status": "up",
+    "status": "down",
     "uptime": "99.40%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.32%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.40%",
     "time": 1728,
     "timeDay": 1565,
-    "timeWeek": 1335,
+    "timeWeek": 1317,
     "timeMonth": 1365,
     "timeYear": 1728,
     "dailyMinutesDown": {
@@ -82,7 +84,8 @@
       "2026-06-21": 88,
       "2026-06-22": 49,
       "2026-10-22": 1323,
-      "2026-10-21": 356
+      "2026-10-21": 356,
+      "2026-12-20": 10
     }
   },
   {
@@ -90,15 +93,15 @@
     "url": "https://www.spika-spiele.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.spika-spiele.de.ico",
     "slug": "spika",
-    "status": "up",
-    "uptime": "99.87%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.87%",
+    "status": "down",
+    "uptime": "99.86%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.86%",
     "time": 1652,
     "timeDay": 1673,
-    "timeWeek": 1855,
+    "timeWeek": 1755,
     "timeMonth": 1718,
     "timeYear": 1652,
     "dailyMinutesDown": {
@@ -106,7 +109,8 @@
       "2026-06-13": 65,
       "2026-06-21": 84,
       "2026-06-22": 45,
-      "2026-10-21": 212
+      "2026-10-21": 212,
+      "2026-12-20": 5
     }
   },
   {
@@ -115,11 +119,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.handelsgut.net.ico",
     "slug": "handelsgut",
     "status": "down",
-    "uptime": "48.93%",
+    "uptime": "48.75%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "48.93%",
+    "uptimeYear": "48.75%",
     "time": 1411,
     "timeDay": 0,
     "timeWeek": 0,
@@ -129,7 +133,7 @@
       "2026-06-05": 22,
       "2026-06-13": 60,
       "2026-06-21": 79,
-      "2026-12-20": 243,
+      "2026-12-20": 1399,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
